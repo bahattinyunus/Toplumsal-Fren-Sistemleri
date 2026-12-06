@@ -170,3 +170,7 @@ Bu projenin kodu varsayılan olarak `MIT` lisansı ile yayımlanmıştır. Eğer
 ## 📬 İletişim ve Katkı Döngüsü
 
 Sorular veya işbirlikleri için issue açın veya pull request gönderin. Büyük değişiklikler için önce issue'da tartışma açılması önerilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

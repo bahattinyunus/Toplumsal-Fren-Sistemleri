@@ -1,4 +1,0 @@
-# Runtime dependencies for extended features
-matplotlib>=3.0
-
-# Add more dependencies as project expands (e.g. numpy, pandas)
